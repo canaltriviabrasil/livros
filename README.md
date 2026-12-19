@@ -1,6 +1,6 @@
 # Página de livros do Trivia Brasil Quiz
 
-Página com os links de afiliado dos livros do canal [@TriviaBrasilQuiz](https://www.youtube.com/@TriviaBrasilQuiz). É HTML e CSS puros: não há nada para instalar nem compilar.
+Página com os links de afiliado dos livros do canal [@TriviaBrasilQuiz](https://www.youtube.com/@TriviaBrasilQuiz). Está no ar em <https://canaltriviabrasil.github.io/livros/>. É HTML e CSS puros: não há nada para instalar nem compilar.
 
 - `index.html`: os textos e os links
 - `estilo.css`: o visual
@@ -28,4 +28,8 @@ O GitHub Pages atualiza a página alguns minutos depois do push.
 
 ## Link direto para um livro
 
-Cada livro tem um endereço próprio, útil na descrição do vídeo: o endereço da página seguido de `#o-poder-do-habito`, `#habitos-atomicos` ou `#mindset`.
+Cada livro tem um endereço próprio, útil na descrição do vídeo:
+
+- <https://canaltriviabrasil.github.io/livros/#o-poder-do-habito>
+- <https://canaltriviabrasil.github.io/livros/#habitos-atomicos>
+- <https://canaltriviabrasil.github.io/livros/#mindset>
