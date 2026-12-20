@@ -1,29 +1,38 @@
 <!DOCTYPE html>
+<!-- Página montada por gerar.mjs. Não edite aqui: mude o texto em posts/ e rode de novo. -->
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; img-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Livros do Trivia Brasil Quiz</title>
   <meta name="description" content="Os livros que viraram vídeo no canal Trivia Brasil Quiz, com o que os estudos confirmam e os links para comprar na Amazon e no Mercado Livre.">
   <meta name="theme-color" content="#ffc928">
-  <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Livros do Trivia Brasil Quiz">
-  <meta property="og:description" content="Os livros que viraram vídeo no canal, com o que os estudos confirmam.">
+  <meta property="og:description" content="Os livros que viraram vídeo no canal Trivia Brasil Quiz, com o que os estudos confirmam e os links para comprar na Amazon e no Mercado Livre.">
   <meta property="og:url" content="https://canaltriviabrasil.github.io/livros/">
   <meta property="og:image" content="https://canaltriviabrasil.github.io/livros/img/compartilhar.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <link rel="canonical" href="https://canaltriviabrasil.github.io/livros/">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://canaltriviabrasil.github.io/livros/">
+  <meta property="og:type" content="website">
+  <link rel="next" href="https://canaltriviabrasil.github.io/livros/pagina/2/">
   <link rel="icon" type="image/png" href="img/icone.png">
   <link rel="apple-touch-icon" href="img/icone.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow:wght@500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&amp;family=Barlow:wght@500;700&amp;display=swap">
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+
+  <nav class="barra" aria-label="Principal">
+    <a class="barra-marca" href="./"><img src="img/icone.png" width="180" height="180" alt="">Trivia Brasil Quiz</a>
+    <a href="#estante">Estante</a>
+    <a href="https://www.youtube.com/@TriviaBrasilQuiz">Canal</a>
+  </nav>
 
   <header class="topo">
     <a class="topo-capa" href="https://www.youtube.com/@TriviaBrasilQuiz">
@@ -34,87 +43,89 @@
     </a>
   </header>
 
-  <main>
-    <div class="abertura">
-      <h1>Os livros dos vídeos</h1>
-      <p>Cada livro daqui tem um vídeo no canal que vai do começo ao fim e confere as ideias com a ciência.</p>
-      <p class="aviso"><strong>#publi</strong> Os links das lojas são de afiliado e rendem comissão ao canal.</p>
-    </div>
+  <div class="grade">
+    <main>
+      <div class="abertura">
+        <h1>Os livros dos vídeos</h1>
+        <p>Cada livro daqui tem um vídeo no canal que vai do começo ao fim e confere as ideias com a ciência.</p>
+        <p class="aviso"><strong>#publi</strong> Os links das lojas são de afiliado e rendem comissão ao canal.</p>
+      </div>
 
-    <!--
-      PARA ADICIONAR UM LIVRO: copie um bloco <article> inteiro, cole aqui em cima
-      (o mais novo vem primeiro) e troque id, vídeo, imagem, textos e os dois links.
-    -->
+      <article class="livro livro-destaque" id="o-poder-do-habito">
+        <time class="estouro" datetime="2026-12-19">19 dez <span>2026</span></time>
+        <a class="livro-capa" href="o-poder-do-habito/">
+          <img src="img/o-poder-do-habito.webp" width="960" height="540" alt="">
+          <span>Ler o post<span class="so-leitor">: Como reprogramar um hábito em quatro passos</span></span>
+        </a>
+        <div class="livro-texto">
+          <p class="etiqueta">Para trocar um hábito ruim</p>
+          <h2><a href="o-poder-do-habito/">Como reprogramar um hábito em quatro passos</a></h2>
+          <p class="autor">O Poder do Hábito, de Charles Duhigg</p>
+          <p>Hábito não se apaga. Você mantém a deixa e a recompensa, e troca a rotina que fica no meio.</p>
+        </div>
+        <div class="livro-ciencia">
+          <h3>O que a ciência diz</h3>
+          <p>A força de vontade que cansa como um músculo não se sustentou: um teste em 23 laboratórios achou efeito quase zero.</p>
+        </div>
+        <div class="livro-lojas">
+          <a class="botao botao-amazon" href="https://link.amazon/B0jjTBT46" target="_blank" rel="sponsored noopener">Comprar na Amazon<span class="so-leitor">: O Poder do Hábito</span></a>
+          <a class="botao botao-ml" href="https://meli.la/1g9tqNL" target="_blank" rel="sponsored noopener">Comprar no Mercado Livre<span class="so-leitor">: O Poder do Hábito</span></a>
+        </div>
+      </article>
 
-    <article class="livro" id="o-poder-do-habito">
-      <a class="livro-video" href="https://www.youtube.com/watch?v=hRcAnO_iBzY">
-        <img src="img/o-poder-do-habito.webp" width="960" height="540" alt="">
-        <span>Ver o vídeo de 13 min<span class="so-leitor"> sobre O Poder do Hábito</span></span>
-      </a>
-      <div class="livro-texto">
-        <p class="etiqueta">Para trocar um hábito ruim</p>
-        <h2>O Poder do Hábito</h2>
-        <p class="autor">Charles Duhigg</p>
-        <p>Hábito não se apaga. Você mantém a deixa e a recompensa, e troca a rotina que fica no meio.</p>
-      </div>
-      <div class="livro-ciencia">
-        <h3>O que a ciência diz</h3>
-        <p>A força de vontade que cansa como um músculo não se sustentou: um teste em 23 laboratórios achou efeito quase zero.</p>
-      </div>
-      <div class="livro-lojas">
-        <a class="botao botao-amazon" href="https://link.amazon/B0jjTBT46" target="_blank" rel="sponsored noopener">Comprar na Amazon<span class="so-leitor">: O Poder do Hábito</span></a>
-        <a class="botao botao-ml" href="https://meli.la/1g9tqNL" target="_blank" rel="sponsored noopener">Comprar no Mercado Livre<span class="so-leitor">: O Poder do Hábito</span></a>
-      </div>
-    </article>
+      <article class="livro" id="habitos-atomicos">
+        <time class="estouro" datetime="2026-12-17">17 dez <span>2026</span></time>
+        <a class="livro-capa" href="habitos-atomicos/">
+          <img src="img/habitos-atomicos.webp" width="960" height="540" alt="" loading="lazy">
+          <span>Ler o post<span class="so-leitor">: Como criar hábitos sem força de vontade</span></span>
+        </a>
+        <div class="livro-texto">
+          <p class="etiqueta">Para começar um hábito novo</p>
+          <h2><a href="habitos-atomicos/">Como criar hábitos sem força de vontade</a></h2>
+          <p class="autor">Hábitos Atômicos, de James Clear</p>
+          <p>Em vez de contar com força de vontade, monte um sistema: passos pequenos, ligados a quem você quer ser.</p>
+        </div>
+        <div class="livro-ciencia">
+          <h3>O que a ciência diz</h3>
+          <p>Em um estudo, 91% das pessoas que escreveram um plano foram treinar. Já o “37 vezes melhor” é conta, não medição.</p>
+        </div>
+        <div class="livro-lojas">
+          <a class="botao botao-amazon" href="https://link.amazon/B03hH9Kvz" target="_blank" rel="sponsored noopener">Comprar na Amazon<span class="so-leitor">: Hábitos Atômicos</span></a>
+          <a class="botao botao-ml" href="https://meli.la/2SN6Ybp" target="_blank" rel="sponsored noopener">Comprar no Mercado Livre<span class="so-leitor">: Hábitos Atômicos</span></a>
+        </div>
+      </article>
 
-    <article class="livro" id="habitos-atomicos">
-      <a class="livro-video" href="https://www.youtube.com/watch?v=_geWU8cbVYo">
-        <img src="img/habitos-atomicos.webp" width="960" height="540" alt="" loading="lazy">
-        <span>Ver o vídeo de 13 min<span class="so-leitor"> sobre Hábitos Atômicos</span></span>
-      </a>
-      <div class="livro-texto">
-        <p class="etiqueta">Para começar um hábito novo</p>
-        <h2>Hábitos Atômicos</h2>
-        <p class="autor">James Clear</p>
-        <p>Em vez de contar com força de vontade, monte um sistema: passos pequenos, ligados a quem você quer ser.</p>
-      </div>
-      <div class="livro-ciencia">
-        <h3>O que a ciência diz</h3>
-        <p>Em um estudo, 91% das pessoas que escreveram um plano foram treinar. Já o “37 vezes melhor” é conta, não medição.</p>
-      </div>
-      <div class="livro-lojas">
-        <a class="botao botao-amazon" href="https://link.amazon/B03hH9Kvz" target="_blank" rel="sponsored noopener">Comprar na Amazon<span class="so-leitor">: Hábitos Atômicos</span></a>
-        <a class="botao botao-ml" href="https://meli.la/2SN6Ybp" target="_blank" rel="sponsored noopener">Comprar no Mercado Livre<span class="so-leitor">: Hábitos Atômicos</span></a>
-      </div>
-    </article>
+      <nav class="paginas" aria-label="Páginas do blog">
+        
+        <ol><li><a href="./" aria-current="page"><span class="so-leitor">Página </span>1</a></li><li><a href="pagina/2/"><span class="so-leitor">Página </span>2</a></li></ol>
+        <a class="botao" rel="next" href="pagina/2/">Mais antigos</a>
+      </nav>
+    </main>
 
-    <article class="livro" id="mindset">
-      <a class="livro-video" href="https://www.youtube.com/watch?v=378UIRLZSmo">
-        <img src="img/mindset.webp" width="960" height="540" alt="" loading="lazy">
-        <span>Ver o vídeo de 19 min<span class="so-leitor"> sobre Mindset</span></span>
-      </a>
-      <div class="livro-texto">
-        <p class="etiqueta">Para parar de desistir</p>
-        <h2>Mindset</h2>
-        <p class="autor">Carol S. Dweck</p>
-        <p>Quem acha que talento é fixo vê cada erro como um veredicto e prefere desistir a parecer incapaz.</p>
-      </div>
-      <div class="livro-ciencia">
-        <h3>O que a ciência diz</h3>
-        <p>O efeito existe, mas é bem menor do que o livro faz parecer. Em um teste com mais de 12 mil alunos, ele foi pequeno.</p>
-      </div>
-      <div class="livro-lojas">
-        <a class="botao botao-amazon" href="https://link.amazon/B0f0HFEt3" target="_blank" rel="sponsored noopener">Comprar na Amazon<span class="so-leitor">: Mindset</span></a>
-        <a class="botao botao-ml" href="https://meli.la/1mbNXKx" target="_blank" rel="sponsored noopener">Comprar no Mercado Livre<span class="so-leitor">: Mindset</span></a>
-      </div>
-    </article>
-  </main>
+    <aside class="lateral">
+      <section class="estante" id="estante">
+        <h2>Todos os livros</h2>
+        <ul>
+          <li><a href="o-poder-do-habito/"><strong>O Poder do Hábito</strong> <span>Charles Duhigg</span></a></li>
+          <li><a href="habitos-atomicos/"><strong>Hábitos Atômicos</strong> <span>James Clear</span></a></li>
+          <li id="mindset"><a href="mindset/"><strong>Mindset</strong> <span>Carol S. Dweck</span></a></li>
+        </ul>
+      </section>
+      <section class="quadro canal">
+        <img src="img/icone.png" width="180" height="180" alt="" loading="lazy">
+        <div>
+          <h2>Assista no canal</h2>
+          <p>Cada livro, do começo ao fim, conferido com a ciência.</p>
+          <a class="botao botao-canal" href="https://www.youtube.com/@TriviaBrasilQuiz?sub_confirmation=1">Inscrever-se</a>
+        </div>
+      </section>
+    </aside>
+  </div>
 
   <footer class="rodape">
     <div class="rodape-dentro">
       <h2>Qual livro você quer ver no canal?</h2>
       <p>Conte nos comentários de qualquer vídeo.</p>
-      <a class="botao botao-canal" href="https://www.youtube.com/@TriviaBrasilQuiz?sub_confirmation=1">Inscrever-se no canal</a>
       <p class="legal">Os links de livros são de afiliado e rendem comissão ao canal. Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas.</p>
     </div>
   </footer>
