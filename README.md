@@ -74,6 +74,7 @@ O GitHub Pages não deixa configurar cabeçalhos, então não dá para impedir q
 
 Use o endereço do post na descrição do vídeo:
 
+- <https://canaltriviabrasil.github.io/livros/o-pequeno-principe/>
 - <https://canaltriviabrasil.github.io/livros/o-poder-do-habito/>
 - <https://canaltriviabrasil.github.io/livros/habitos-atomicos/>
 - <https://canaltriviabrasil.github.io/livros/mindset/>
